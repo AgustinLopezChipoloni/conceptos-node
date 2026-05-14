@@ -1,0 +1,21 @@
+{
+  "name": "conceptosdenode",
+  "version": "1.0.0",
+  "description": "\"conceptos de Node.js\"",
+  "keywords": [
+    "\"modules",
+    "argumentos",
+    "comandos\""
+  ],
+  "repository": {
+    "type": "git",
+    "url": "\"Conceptos-Node\""
+  },
+  "license": "ISC",
+  "author": "\"Lopez agustin\"",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
